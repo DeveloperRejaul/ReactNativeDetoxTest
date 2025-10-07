@@ -7,8 +7,11 @@ import ReactAppDependencyProvider
 class AppDelegate: UIResponder, UIApplicationDelegate {
   var window: UIWindow?
 
+  // 👇 Make this accessible to Objective-C (for Detox)
+  @objc var reactNativeFactory: RCTReactNativeFactory?
+  
   var reactNativeDelegate: ReactNativeDelegate?
-  var reactNativeFactory: RCTReactNativeFactory?
+  //var reactNativeFactory: RCTReactNativeFactory?
 
   func application(
     _ application: UIApplication,
